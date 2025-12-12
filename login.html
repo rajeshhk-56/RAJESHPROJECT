@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jashn Craft - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-login">
+    <header>
+        <nav>
+            <div class="logo"><img src="logo.svg" alt="Jashn Craft"
+                    style="height: 40px; vertical-align: middle; margin-right: 8px;"> Jashn Craft</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home & Events</a></li>
+                <li><a href="about.html">About & Testimonials</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html" class="btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-header" style="text-align: center; margin-bottom: 2rem;">
+            <h1>Welcome Back</h1>
+            <p>Please login to access your dashboard.</p>
+        </section>
+
+        <div class="form-container">
+            <h2 style="text-align: center; margin-bottom: 1.5rem; color: var(--secondary);">Login</h2>
+
+            <form onsubmit="return validateLogin(event)">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem;">Don't have an account? <a href="signup.html"
+                    style="color: var(--primary);">Sign Up</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jashn Craft Management. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
