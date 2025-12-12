@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
-  <rect width="800" height="600" fill="#ff6b6b"/>
-  <path d="M300 200 L300 400 M500 200 L500 400" stroke="white" stroke-width="10"/>
-  <path d="M300 400 Q300 450 350 450 L450 450 Q500 450 500 400" fill="none" stroke="white" stroke-width="10"/>
-  <text x="400" y="550" text-anchor="middle" font-family="Arial" font-size="60" fill="white">Anniversary</text>
-</svg>
